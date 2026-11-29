@@ -1,0 +1,20 @@
+{
+  "name": "doodle-verse-animation",
+  "version": "1.1.0",
+  "description": "Doodle Verse Animation: flat 2D cartoon characters in a colourful hand-painted 3D world. Bring a voiceover or a script and get a finished MP4 with music, captions, two thumbnails and post text.",
+  "author": {
+    "name": "Doodle Verse Animation"
+  },
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "animation",
+    "voiceover",
+    "cartoon",
+    "doodle verse",
+    "explainer",
+    "three.js",
+    "youtube shorts",
+    "faceless channel"
+  ]
+}

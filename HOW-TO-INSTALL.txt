@@ -1,0 +1,58 @@
+ANIMATION PLUGINS - STANDALONE INSTALL GUIDE
+
+Included plugins (each is 100% independent - install one, two, or all three):
+  1. Doodle Verse Animation      (doodle-verse-animation)
+     Flat 2D bean-head cartoon characters in a colourful hand-painted 3D world (Three.js + Playwright).
+  2. Vox Style Animation         (vox-style-animation)
+     Paper-collage documentary explainers with cut-outs, tape, film grain, arrows & headlines (Remotion).
+  3. Silhouette Stickman Animation (silhouette-stickman-animation)
+     Glowing stick-figure story studio with bundled costumes & 3D-emoji icons, After Effects JSX engine,
+     Python/Skia fallback renderer, and the ae-desktop MCP server (no separate plugin needed).
+
+----------------------------------------------------------------------
+INSTALL IN GOOGLE ANTIGRAVITY (NEW / FRESH INSTALL)
+----------------------------------------------------------------------
+Option A - From the separate .zip files (recommended for Antigravity):
+  1. Choose the plugin zip(s) you want:
+       - Doodle-Verse-Animation.zip
+       - Vox-Style-Animation.zip
+       - Silhouette-Stickman-Animation.zip
+  2. Extract the zip so its folder sits directly inside your Antigravity plugins folder:
+       Windows: %USERPROFILE%\.gemini\config\plugins\
+       macOS/Linux: ~/.gemini/config/plugins/
+     Check that you end up with:
+       ...\.gemini\config\plugins\doodle-verse-animation\plugin.json
+       ...\.gemini\config\plugins\vox-style-animation\plugin.json
+       ...\.gemini\config\plugins\silhouette-stickman-animation\plugin.json
+  3. Restart Antigravity (or open a new session). Zero other plugins are needed.
+
+Option B - From the .plugin files in Animation-Plugins-Complete.zip:
+  Each .plugin file is a zip archive that already contains both root `plugin.json` (Antigravity)
+  and `.claude-plugin/plugin.json` (Claude Desktop). Unzip a .plugin file into:
+       ~/.gemini/config/plugins/<plugin-folder-name>/
+
+----------------------------------------------------------------------
+INSTALL IN CLAUDE DESKTOP (optional)
+----------------------------------------------------------------------
+  1. Extract Animation-Plugins-Complete.zip and keep the .plugin files as .plugin archives.
+  2. Open Claude Desktop -> Plugin Settings -> add whichever .plugin file(s) you want.
+  3. Restart Claude Desktop.
+
+----------------------------------------------------------------------
+FIRST RUN ON A NEW COMPUTER
+----------------------------------------------------------------------
+  1. Open an empty workspace/project folder for your videos.
+  2. Ask the assistant:
+       set up the animation studio
+     The built-in `animation-setup` skill checks and helps install Node.js 18+, Python 3.10+,
+     ffmpeg, and required Python packages.
+  3. Paste a script or attach a voiceover (mp3/wav) and ask, for example:
+       Make a Doodle Verse animation from this script, 9:16 for Shorts.
+       Make a Vox style animation from this voiceover.
+       Make a Silhouette Stickman animation from this script, 9:16.
+
+NOTES
+- After Effects and paid API keys (ElevenLabs / Kie.ai) are optional:
+  all three plugins work free with local Edge TTS, and Silhouette Stickman Animation
+  automatically uses its built-in Python/Skia renderer when After Effects is not installed.
+- Do not let your PC sleep while rendering.

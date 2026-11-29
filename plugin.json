@@ -1,0 +1,14 @@
+{
+  "name": "doodle-verse-animation",
+  "displayName": "Doodle Verse Animation",
+  "version": "1.1.0",
+  "description": "Doodle Verse Animation: flat 2D cartoon characters in a colourful hand-painted 3D world. Bring a voiceover or a script and get a finished MP4 with music, captions, two thumbnails and post text.",
+  "author": {
+    "name": "Doodle Verse Animation"
+  },
+  "suggestedPrompts": [
+    "Set up the animation studio",
+    "Make a Doodle Verse animation from a script, 9:16 for Shorts",
+    "Give me 10 cartoon short video ideas in Doodle Verse style"
+  ]
+}
